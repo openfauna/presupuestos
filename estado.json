@@ -1,0 +1,2273 @@
+{
+ "actualizado": "2026-12-09T06:08+01:00",
+ "ejercicio": 2027,
+ "municipios": [
+  {
+   "id": "san-miguel-de-salinas",
+   "nombre": "San Miguel de Salinas",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 18 nov 2026. Reclamaciones hasta el 10 dic 2026.",
+   "plazo_hasta": "2026-12-10",
+   "dias_habiles_restantes": 2,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-18",
+    "bop": "220",
+    "edicto": "8941",
+    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO DEL AYUNTAMIENTO DE SAN MIGUEL DE SALINAS PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/18_220/2026_008941.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "confrides",
+   "nombre": "Confrides",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 24 nov 2026. Reclamaciones hasta el 16 dic 2026.",
+   "plazo_hasta": "2026-12-16",
+   "dias_habiles_restantes": 6,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 feb 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-11-24",
+    "bop": "224",
+    "edicto": "9070",
+    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL, BASES DE EJECUCIÓN Y PLANTILLA DE PERSONAL DEL AYUNTAMIENTO DE CONFRIDES PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/24_224/2026_009070.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "facheca",
+   "nombre": "Facheca",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 24 nov 2026. Reclamaciones hasta el 16 dic 2026.",
+   "plazo_hasta": "2026-12-16",
+   "dias_habiles_restantes": 6,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 19 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-24",
+    "bop": "224",
+    "edicto": "9091",
+    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO MUNICIPAL PARA EL EJERCICIO 2027 DEL AYUNTAMIENTO DE FAGECA.",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/24_224/2026_009091.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-08-13",
+     "bop": "152",
+     "edicto": "6243",
+     "extracto": "PLAN MUNICIPAL DE GESTIÓN DE COLONIAS FELINAS DE FAGECA",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/08/13_152/2026_006243.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "villajoyosa-vila-joiosa-la",
+   "nombre": "Villajoyosa/La Vila Joiosa",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 24 nov 2026. Reclamaciones hasta el 16 dic 2026.",
+   "plazo_hasta": "2026-12-16",
+   "dias_habiles_restantes": 6,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-24",
+    "bop": "224",
+    "edicto": "9081",
+    "extracto": "APROBACIÓN INICIAL PRESUPUESTO GENERAL 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/24_224/2026_009081.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "hondon-de-las-nieves",
+   "nombre": "Hondón de las Nieves",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 25 nov 2026. Reclamaciones hasta el 17 dic 2026.",
+   "plazo_hasta": "2026-12-17",
+   "dias_habiles_restantes": 7,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-25",
+    "bop": "225",
+    "edicto": "9110",
+    "extracto": "APROBACIÓN PRESUPUESTO 2027 Y APROBACIÓN PLANTILLA DE PERSONAL INICIAL",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009110.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "tarbena",
+   "nombre": "Tárbena",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 25 nov 2026. Reclamaciones hasta el 17 dic 2026.",
+   "plazo_hasta": "2026-12-17",
+   "dias_habiles_restantes": 7,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 15 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-25",
+    "bop": "225",
+    "edicto": "9100",
+    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL Y DE LA PLANTILLA DE PERSONAL PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009100.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "albatera",
+   "nombre": "Albatera",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 26 nov 2026. Reclamaciones hasta el 18 dic 2026.",
+   "plazo_hasta": "2026-12-18",
+   "dias_habiles_restantes": 8,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 abr 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-11-26",
+    "bop": "226",
+    "edicto": "9160",
+    "extracto": "APROBACIÓN INICIAL PRESUPUESTO GENERAL 2027 Y PLANTILLA DE PERSONAL",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/26_226/2026_009160.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "elche-elx",
+   "nombre": "Elche/Elx",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 27 nov 2026. Reclamaciones hasta el 21 dic 2026.",
+   "plazo_hasta": "2026-12-21",
+   "dias_habiles_restantes": 9,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 ene 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-11-27",
+    "bop": "227",
+    "edicto": "9230",
+    "extracto": "EDICTO APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL DEL EXCMO. AYUNTAMIENTO DE ELCHE PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/27_227/2026_009230.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "canada",
+   "nombre": "Cañada",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026. Reclamaciones hasta el 22 dic 2026.",
+   "plazo_hasta": "2026-12-22",
+   "dias_habiles_restantes": 10,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 26 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-30",
+    "bop": "228",
+    "edicto": "9247",
+    "extracto": "ANUNCIO APROBACIÓN INICIAL DEL PRESUPUESTO MUNICIPAL PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009247.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-07-31",
+     "bop": "144",
+     "edicto": "5656",
+     "extracto": "ANUNCIO APROBACIÓN DEFINITIVA  PROGRAMA DE GESTIÓN DE LAS COLONIAS FELINAS DE CAÑADA",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/07/31_144/2025_005656.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-06-03",
+     "bop": "104",
+     "edicto": "3802",
+     "extracto": "EXPOSICIÓN PÚBLICA DE APROBACIÓN DEL PLAN DE GESTIÓN ÉTICA DE COLONIAS FELINAS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/06/03_104/2025_003802.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "novelda",
+   "nombre": "Novelda",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026. Reclamaciones hasta el 22 dic 2026.",
+   "plazo_hasta": "2026-12-22",
+   "dias_habiles_restantes": 10,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-30",
+    "bop": "228",
+    "edicto": "9248",
+    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO PARA 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009248.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "petrer",
+   "nombre": "Petrer",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026. Reclamaciones hasta el 22 dic 2026.",
+   "plazo_hasta": "2026-12-22",
+   "dias_habiles_restantes": 10,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 29 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-30",
+    "bop": "228",
+    "edicto": "9271",
+    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL DEL AÑO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009271.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "sax",
+   "nombre": "Sax",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026. Reclamaciones hasta el 22 dic 2026.",
+   "plazo_hasta": "2026-12-22",
+   "dias_habiles_restantes": 10,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 14 ene 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-11-30",
+    "bop": "228",
+    "edicto": "9255",
+    "extracto": "APROBACIÓN INICIAL PRESUPUESTO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009255.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "verger-el",
+   "nombre": "El Verger",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026. Reclamaciones hasta el 22 dic 2026.",
+   "plazo_hasta": "2026-12-22",
+   "dias_habiles_restantes": 10,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-30",
+    "bop": "228",
+    "edicto": "9253",
+    "extracto": "APROVACIÓ INICIAL PRESSUPOST GENERAL EXERCICI 2027 AJUNTAMENT DEL VERGER.",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009253.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-08-07",
+     "bop": "148",
+     "edicto": "6084",
+     "extracto": "ANUNCI APROVACIO INICIAL REGLAMENT MUNICIPAL DE GESTIO DE COLONIES FELINES",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/08/07_148/2026_006084.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "busot",
+   "nombre": "Busot",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 1 dic 2026. Reclamaciones hasta el 23 dic 2026.",
+   "plazo_hasta": "2026-12-23",
+   "dias_habiles_restantes": 11,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 29 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-01",
+    "bop": "229",
+    "edicto": "9318",
+    "extracto": "APROBACIÓN INICIAL PRESUPUESTO MUNICIPAL DEL EJERCICIO 2027.",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/01_229/2026_009318.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "finestrat",
+   "nombre": "Finestrat",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 1 dic 2026. Reclamaciones hasta el 23 dic 2026.",
+   "plazo_hasta": "2026-12-23",
+   "dias_habiles_restantes": 11,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 2 mar 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-01",
+    "bop": "229",
+    "edicto": "9312",
+    "extracto": "EXPOSICIÓN PÚBLICA DE LA APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL DEL AYUNTAMIENTO DE FINESTRAT PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/01_229/2026_009312.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-12-02",
+     "bop": "230",
+     "edicto": "9357",
+     "extracto": "EXPOSICIÓN PÚBLICA APROBACIÓN INICIAL MODIFICACIÓN ORDENANZA FISCAL Nº 29 REGULADORA TASA PRESTACIÓN SERVICIO RECOGIDA MUNICIPAL ANIMALES ABANDONADOS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/02_230/2026_009357.pdf",
+     "anio": 2027,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-07-21",
+     "bop": "136",
+     "edicto": "5342",
+     "extracto": "APROBACIÓN DEFINITIVA MODIFICACIÓN ORDENANZA FISCAL Nº 29: REGULADORA TASA POR PRESTACIÓN DEL SERVICIO DE RECOGIDA MUNICIPAL DE ANIMALES ABANDONADOS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/07/21_136/2025_005342.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "lorcha-orxa-l",
+   "nombre": "Lorcha/L'Orxa",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 2 dic 2026. Reclamaciones hasta el 24 dic 2026.",
+   "plazo_hasta": "2026-12-24",
+   "dias_habiles_restantes": 12,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 12 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-02",
+    "bop": "230",
+    "edicto": "9366",
+    "extracto": "ANUNCIO APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL PARA EL EJERCICIO 2027.",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/02_230/2026_009366.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "alcosser",
+   "nombre": "Alcosser",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 4 dic 2026. Reclamaciones hasta el 29 dic 2026.",
+   "plazo_hasta": "2026-12-29",
+   "dias_habiles_restantes": 14,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-04",
+    "bop": "232",
+    "edicto": "9441",
+    "extracto": "APROBACION INICIAL PRESUPUESTO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/04_232/2026_009441.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "hondon-de-los-frailes",
+   "nombre": "Hondón de los Frailes",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 4 dic 2026. Reclamaciones hasta el 29 dic 2026.",
+   "plazo_hasta": "2026-12-29",
+   "dias_habiles_restantes": 14,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 6 jul 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-04",
+    "bop": "232",
+    "edicto": "9422",
+    "extracto": "APROBACIÓN INICIAL PRESUPUESTO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/04_232/2026_009422.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "guardamar-del-segura",
+   "nombre": "Guardamar del Segura",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 7 dic 2026. Reclamaciones hasta el 30 dic 2026.",
+   "plazo_hasta": "2026-12-30",
+   "dias_habiles_restantes": 15,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 5 ene 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-07",
+    "bop": "233",
+    "edicto": "9482",
+    "extracto": "EDICTO APROBACION INICIAL PRESUPUESTO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/07_233/2026_009482.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "campo-de-mirra-camp-de-mirra-el",
+   "nombre": "Campo de Mirra/El Camp de Mirra",
+   "estado": "sin_fase",
+   "texto": "Publicado: revisar anuncio",
+   "detalle": "Anuncio sobre el presupuesto del 30 nov 2026 sin indicar la fase en el título.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto publicado: 2026",
+   "anuncio": {
+    "fecha_bop": "2026-11-30",
+    "bop": "228",
+    "edicto": "9262",
+    "extracto": "PRESUPUESTO DEL AYUNTAMIENTO DE CAMPO DE MIRRA PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009262.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-07-31",
+     "bop": "144",
+     "edicto": "5676",
+     "extracto": "APROBACIÓN DEFINITIVA DEL PLAN DE GESTIÓN ÉTICA DE COLONIAS FELINAS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/07/31_144/2025_005676.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-06-03",
+     "bop": "104",
+     "edicto": "3803",
+     "extracto": "EXPOSICIÓN PÚBLICA DE APROBACIÓN DEL PLAN DE GESTIÓN ÉTICA DE COLONIAS FELINAS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/06/03_104/2025_003803.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "agost",
+   "nombre": "Agost",
+   "estado": "cerrado",
+   "texto": "Plazo cerrado",
+   "detalle": "Aprobación inicial en el BOP el 13 nov 2026; el plazo terminó el 4 dic 2026. Pendiente de aprobación definitiva.",
+   "plazo_hasta": "2026-12-04",
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 11 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-13",
+    "bop": "217",
+    "edicto": "8837",
+    "extracto": "EDICTO DE LA APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL PARA EL 2027 Y DE LA PLANTILLA DE PERSONAL.",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/13_217/2026_008837.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "millena",
+   "nombre": "Millena",
+   "estado": "cerrado",
+   "texto": "Plazo cerrado",
+   "detalle": "Aprobación inicial en el BOP el 13 oct 2026; el plazo terminó el 3 nov 2026. Pendiente de aprobación definitiva.",
+   "plazo_hasta": "2026-11-03",
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 21 nov 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-10-13",
+    "bop": "194",
+    "edicto": "7815",
+    "extracto": "ANUNCI D'APROVACIÓ INICIAL PRESSUPOST 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/10/13_194/2026_007815.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "tormos",
+   "nombre": "Tormos",
+   "estado": "cerrado",
+   "texto": "Plazo cerrado",
+   "detalle": "Aprobación inicial en el BOP el 10 nov 2026; el plazo terminó el 1 dic 2026. Pendiente de aprobación definitiva.",
+   "plazo_hasta": "2026-12-01",
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 28 oct 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-10",
+    "bop": "214",
+    "edicto": "8722",
+    "extracto": "APROBACIÓN INICIAL PRESUPUESTO GENERAL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/10_214/2026_008722.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "torrevieja",
+   "nombre": "Torrevieja",
+   "estado": "cerrado",
+   "texto": "Plazo cerrado",
+   "detalle": "Aprobación inicial en el BOP el 3 nov 2026; el plazo terminó el 24 nov 2026. Pendiente de aprobación definitiva.",
+   "plazo_hasta": "2026-11-24",
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto publicado: 2026",
+   "anuncio": {
+    "fecha_bop": "2026-11-03",
+    "bop": "209",
+    "edicto": "8465",
+    "extracto": "EXPOSICIÓN AL PÚBLICO PRESUPUESTO GENERAL DEL AYUNTAMIENTO DE TORREVIEJA Y SUS ORGANISMOS AUTÓNOMOS Y PLANTILLA DE PERSONAL PARA EL EJERCIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/03_209/2026_008465.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-11-24",
+     "bop": "224",
+     "edicto": "8964",
+     "extracto": "APROBACIÓN Y APLICACIÓN DEL PROGRAMA DE GESTIÓN ÉTICA DE COLONIAS FELINAS DE TORREVIEJA.",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/24_224/2026_008964.pdf",
+     "anio": 2027,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2026-09-15",
+     "bop": "175",
+     "edicto": "6916",
+     "extracto": "APROBACIÓN Y APLICACIÓN DEL PROGRAMA DE GESTIÓN ÉTICA DE COLONIAS FELINAS DE TORREVIEJA.",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/09/15_175/2026_006916.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "adsubia",
+   "nombre": "Adsubia",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "agres",
+   "nombre": "Agres",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 7 sep 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "aigues",
+   "nombre": "Aigües",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 9 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "alcalali",
+   "nombre": "Alcalalí",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "alcoleja",
+   "nombre": "Alcoleja",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 22 jun 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "alcoy-alcoi",
+   "nombre": "Alcoy/Alcoi",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 16 jun 2026)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-02-16",
+     "bop": "31",
+     "edicto": "874",
+     "extracto": "APROBACIÓN DEFINITIVA DE LA ORDENANZA MUNICIPAL SOBRE TENENCIA, PROTECCIÓN Y BIENESTAR ANIMAL",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/02/16_31/2026_000874.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-08-14",
+     "bop": "154",
+     "edicto": "6011",
+     "extracto": "APROBACIÓN INICIAL DE LA ORDENANZA MUNICIPAL DE TENENCIA, PROTECCIÓN Y BIENESTAR ANIMAL",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/08/14_154/2025_006011.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "alfafara",
+   "nombre": "Alfafara",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 feb 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "alfas",
+   "nombre": "L'Alfàs del Pi",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 9 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "algorfa",
+   "nombre": "Algorfa",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto publicado: 2026",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "alguena",
+   "nombre": "Algueña",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 22 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "alicante-alacant",
+   "nombre": "Alicante/Alacant",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 feb 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "almoradi",
+   "nombre": "Almoradí",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 21 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "alqueria-d-asnar-l",
+   "nombre": "L'Alqueria d'Asnar",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 13 mar 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "altea",
+   "nombre": "Altea",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 26 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "aspe",
+   "nombre": "Aspe",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "balones",
+   "nombre": "Balones",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 16 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "banyeres-de-mariola",
+   "nombre": "Banyeres de Mariola",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 31 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benasau",
+   "nombre": "Benasau",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 16 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "beneixama",
+   "nombre": "Beneixama",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 12 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-07-21",
+     "bop": "135",
+     "edicto": "5494",
+     "extracto": "ANUNCIO DE APROBACIÓN DEFINITIVA ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA DE ANIMALES, BIENESTAR Y PROTECCIÓN ANIMAL",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/07/21_135/2026_005494.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2026-05-29",
+     "bop": "100",
+     "edicto": "4094",
+     "extracto": "ANUNCIO DE APROBACIÓN INICIAL ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA DE ANIMALES, BIENESTAR Y PROTECCIÓN ANIMAL.",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/05/29_100/2026_004094.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "benejuzar",
+   "nombre": "Benejúzar",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Sin anuncios de presupuesto en el BOP desde septiembre de 2024",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benferri",
+   "nombre": "Benferri",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 ago 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "beniarbeig",
+   "nombre": "Beniarbeig",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 26 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "beniarres",
+   "nombre": "Beniarrés",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benidoleig",
+   "nombre": "Benidoleig",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benidorm",
+   "nombre": "Benidorm",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 3 jul 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benifallim",
+   "nombre": "Benifallim",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Sin anuncios de presupuesto en el BOP desde septiembre de 2024",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benifato",
+   "nombre": "Benifato",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benigembla",
+   "nombre": "Benigembla",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 13 nov 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benijofar",
+   "nombre": "Benijófar",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 29 may 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benilloba",
+   "nombre": "Benilloba",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 jul 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benillup",
+   "nombre": "Benillup",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 21 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benimantell",
+   "nombre": "Benimantell",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 22 ene 2025)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-08-08",
+     "bop": "150",
+     "edicto": "5865",
+     "extracto": "APROBACIÓN DEFINITIVA DE LA ORDENANZA REGULADORA DE LA TENENCIA RESPONSABLE Y DEL BIENESTAR ANIMAL.",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/08/08_150/2025_005865.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-06-02",
+     "bop": "103",
+     "edicto": "3756",
+     "extracto": "APROBACIÓN INICIAL ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA RESPONSABLE Y DEL BIENESTAR ANIMAL",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/06/02_103/2025_003756.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "benimassot",
+   "nombre": "Benimassot",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 20 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benimeli",
+   "nombre": "Benimeli",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 13 jul 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benissa",
+   "nombre": "Benissa",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "benitachell-poble-nou-de-benitatxell-el",
+   "nombre": "Benitachell/El Poble Nou de Benitatxell",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 5 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "biar",
+   "nombre": "Biar",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "bigastro",
+   "nombre": "Bigastro",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto publicado: 2026",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-05-22",
+     "bop": "96",
+     "edicto": "3298",
+     "extracto": "APROBACIÓN DEFINITIVA ORDENANZA REGULADORA DE CONVIVENCIA CIUDADANA, TENENCIA DE ANIMALES Y OTRAS DISPOSICIONES",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/05/22_96/2025_003298.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-02-05",
+     "bop": "24",
+     "edicto": "652",
+     "extracto": "APROBACIÓN INICIAL ORDENANZA REGULADORA DE CONVIVENCIA CIUDADANA, TENENCIA DE ANIMALES Y OTRAS DISPOSICIONES.",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/02/05_24/2025_000652.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "bolulla",
+   "nombre": "Bolulla",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 18 feb 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "callosa-d-en-sarria",
+   "nombre": "Callosa d'En Sarrià",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "callosa-de-segura",
+   "nombre": "Callosa de Segura",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "calpe-calp",
+   "nombre": "Calpe/Calp",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-02-06",
+     "bop": "25",
+     "edicto": "686",
+     "extracto": "RECTIF. DE ERRORES EN LA ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA Y CONVIVENCIA CIUDADANA EN EL ESPACIO PÚBLICO DE ANIMALES DE COMPAÑÍA",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/02/06_25/2026_000686.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-07-15",
+     "bop": "132",
+     "edicto": "5099",
+     "extracto": "APROBACIÓN DEFINITIVA ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA Y CONVIVENCIA CIUDADANA EN ESPACIOS PÚBLICOS DE ANIMALES DE COMPAÑÍA Y POTENCIALMENTE PELIGROSOS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/07/15_132/2025_005099.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "campello-el",
+   "nombre": "El Campello",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 jun 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "castalla",
+   "nombre": "Castalla",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 14 may 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "castell-de-castells",
+   "nombre": "Castell de Castells",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 feb 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "castell-de-guadalest-el",
+   "nombre": "El Castell de Guadalest",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Sin anuncios de presupuesto en el BOP desde septiembre de 2024",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "catral",
+   "nombre": "Catral",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 9 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "cocentaina",
+   "nombre": "Cocentaina",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 feb 2026)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-11-26",
+     "bop": "226",
+     "edicto": "8556",
+     "extracto": "APROBACIÓN DEFINITIVA ORDENANZA REGULADORA DEL BIENESTAR ANIMAL",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/11/26_226/2025_008556.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-09-30",
+     "bop": "186",
+     "edicto": "6984",
+     "extracto": "APROBACIÓN INICIAL ORDENANZA REGULADORA DEL BIENESTAR ANIMAL",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/09/30_186/2025_006984.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "cox",
+   "nombre": "Cox",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 22 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "crevillent",
+   "nombre": "Crevillent",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "daya-nueva",
+   "nombre": "Daya Nueva",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "daya-vieja",
+   "nombre": "Daya Vieja",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 28 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "denia",
+   "nombre": "Dénia",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 28 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "dolores",
+   "nombre": "Dolores",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 ago 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "elda",
+   "nombre": "Elda",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "famorca",
+   "nombre": "Famorca",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 21 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "formentera-del-segura",
+   "nombre": "Formentera del Segura",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 14 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "gaianes",
+   "nombre": "Gaianes",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 20 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "gata-de-gorgos",
+   "nombre": "Gata de Gorgos",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "gorga",
+   "nombre": "Gorga",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Sin anuncios de presupuesto en el BOP desde septiembre de 2024",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "granja-de-rocamora",
+   "nombre": "Granja de Rocamora",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 28 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "jacarilla",
+   "nombre": "Jacarilla",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 4 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "javea-xabia",
+   "nombre": "Jávea/Xàbia",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 22 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "lliber",
+   "nombre": "Llíber",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 31 ago 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "monforte-del-cid",
+   "nombre": "Monforte del Cid",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 sep 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "monovar-monover",
+   "nombre": "Monóvar/Monòver",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 2 feb 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "montesinos-los",
+   "nombre": "Los Montesinos",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 8 may 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "murla",
+   "nombre": "Murla",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "muro-de-alcoy",
+   "nombre": "Muro de Alcoy",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 29 may 2026)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-06-19",
+     "bop": "116",
+     "edicto": "4419",
+     "extracto": "PROGRAMA DE GESTIÓN Y CONTROL POBLACIONAL DE COLONIAS FELINA URBANAS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/06/19_116/2025_004419.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "mutxamel",
+   "nombre": "Mutxamel",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 19 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-07-31",
+     "bop": "143",
+     "edicto": "5788",
+     "extracto": "DEROGACIÓN DEFINITIVA ORDENANZA MUNICIPAL PARA LA TENENCIA DE ANIMALES POTENCIALMENTE PELIGROSOS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/07/31_143/2026_005788.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2026-04-30",
+     "bop": "80",
+     "edicto": "3022",
+     "extracto": "EXPOSICIÓN PÚBLICA APROBACIÓN INICIAL DEROGACIÓN ORDENANZA MUNICIPAL PARA LA TENENCIA DE ANIMALES POTENCIALMENTE PELIGROSOS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/04/30_80/2026_003022.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "la_nucia",
+   "nombre": "La Nucia",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 17 feb 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "ondara",
+   "nombre": "Ondara",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 25 feb 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "onil",
+   "nombre": "Onil",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 12 jun 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "orba",
+   "nombre": "Orba",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 28 oct 2026)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-11-03",
+     "bop": "209",
+     "edicto": "7848",
+     "extracto": "APROBACIÓN INICIAL DEL PROGRAMA DE GESTIÓN DE COLONIAS FELINAS DEL MUNICIPIO.",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/11/03_209/2025_007848.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "orihuela",
+   "nombre": "Orihuela",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 24 feb 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "orxeta",
+   "nombre": "Orxeta",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 19 jun 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "parcent",
+   "nombre": "Parcent",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 13 feb 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "pedreguer",
+   "nombre": "Pedreguer",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto publicado: 2026",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "pego",
+   "nombre": "Pego",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 jul 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "penaguila",
+   "nombre": "Penàguila",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 5 ago 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "pilar-de-la-horadada",
+   "nombre": "Pilar de la Horadada",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 feb 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "pinoso",
+   "nombre": "Pinoso",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 8 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "planes",
+   "nombre": "Planes",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 21 may 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "polop",
+   "nombre": "Polop",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 2 may 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "quatretondeta",
+   "nombre": "Quatretondeta",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 8 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-12-10",
+     "bop": "235",
+     "edicto": "8951",
+     "extracto": "APROBACIÓN PROVISIONAL IMPOSICIÓN DE LA ORDENANZA REGULADORA POR TENENCIA RESPONSABLE Y BIENESTAR ANIMAL",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/12/10_235/2025_008951.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "rafal",
+   "nombre": "Rafal",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 20 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "rafol-d-almunia-el",
+   "nombre": "El Ràfol d'Almúnia",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 28 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "redovan",
+   "nombre": "Redován",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "relleu",
+   "nombre": "Relleu",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 18 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "rojales",
+   "nombre": "Rojales",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto publicado: 2026",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "romana-la",
+   "nombre": "La Romana",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 4 jul 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "sagra",
+   "nombre": "Sagra",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 19 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "salinas",
+   "nombre": "Salinas",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Sin anuncios de presupuesto en el BOP desde septiembre de 2024",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "san-fulgencio",
+   "nombre": "San Fulgencio",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 24 abr 2025)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2024-10-01",
+     "bop": "189",
+     "edicto": "7617",
+     "extracto": "APROBACIÓN DEFINITIVA ORDENANZA MUNICIPAL DE ANIMALES DE COMPAÑÍA DEL AYUNTAMIENTO DE SAN FULGENCIO",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2024/10/01_189/2024_007617.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "san-isidro",
+   "nombre": "San Isidro",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 2 sep 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "san-vicente-del-raspeig-sant-vicent-del-raspeig",
+   "nombre": "San Vicente del Raspeig/Sant Vicent del Raspeig",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 31 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "sanet-y-negrals",
+   "nombre": "Sanet y Negrals",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 10 nov 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "sant-joan-d-alacant",
+   "nombre": "Sant Joan d'Alacant",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 29 sep 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "santa-pola",
+   "nombre": "Santa Pola",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 18 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "sella",
+   "nombre": "Sella",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 abr 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "senija",
+   "nombre": "Senija",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 19 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "teulada",
+   "nombre": "Teulada",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 29 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "tibi",
+   "nombre": "Tibi",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 10 jun 2026)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2024-11-05",
+     "bop": "212",
+     "edicto": "8636",
+     "extracto": "APROBACIÓN DEFINITIVA PROGRAMA DE GESTIÓN DE COLONIAS FELINAS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2024/11/05_212/2024_008636.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2024-09-24",
+     "bop": "184",
+     "edicto": "7433",
+     "extracto": "APROBACIÓN INICIAL PROGRAMA DE GESTIÓN DE COLONIAS FELINAS DEL MUNICIPIO DE TIBI",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2024/09/24_184/2024_007433.pdf",
+     "anio": 2024,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "tollos",
+   "nombre": "Tollos",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 15 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-11-11",
+     "bop": "215",
+     "edicto": "8599",
+     "extracto": "ORDENANZA MUNICIPAL REGULADORA DEL PLAN DE GESTIÓN ÉTICA DE COLONIAS FELINAS URBANAS EN TM DE TOLLOS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/11_215/2026_008599.pdf",
+     "anio": 2027,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "torremanzanas-torre-de-les-macanes-la",
+   "nombre": "Torremanzanas/La Torre de les Maçanes",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "vall-d-alcala-la",
+   "nombre": "La Vall d'Alcalà",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 10 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "vall-de-gallinera-la",
+   "nombre": "La Vall de Gallinera",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 dic 2025)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "vall-de-laguart-la",
+   "nombre": "La Vall de Laguart",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto publicado: 2026",
+   "anuncio": null,
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-09-17",
+     "bop": "177",
+     "edicto": "6776",
+     "extracto": "APROBACIÓN DEFINITIVA PROGRAMA ÉTICO CONTROL COLONIAS FELINAS URBANAS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/09/17_177/2025_006776.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-05-20",
+     "bop": "94",
+     "edicto": "3369",
+     "extracto": "APROBACIÓN INICIAL PROGRAMA DE CONTROL Y GESTIÓN ÉTICA DE COLONIAS FELINAS URBANAS DEL MUNICIPIO",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/05/20_94/2025_003369.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "villena",
+   "nombre": "Villena",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 25 mar 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "xalo",
+   "nombre": "Xaló",
+   "estado": "pendiente",
+   "texto": "Presupuesto 2027 aún no publicado",
+   "detalle": "",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 22 ene 2026)",
+   "anuncio": null,
+   "proteccion_animal": []
+  },
+  {
+   "id": "ibi",
+   "nombre": "Ibi",
+   "estado": "prorrogado",
+   "texto": "Presupuesto prorrogado",
+   "detalle": "El ayuntamiento anunció la prórroga el 23 jul 2026. Mientras tanto no hay plazo.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 26 may 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-07-23",
+    "bop": "137",
+    "edicto": "5714",
+    "extracto": "APROBACIÓN DEFINITIVA DEL EXPEDIENTE DE MODIFICACIÓN DE CRÉDITO Nº 05/2026 DEL PRESUPUESTO PRORROGADO PARA 2026",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/07/23_137/2026_005714.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-05-06",
+     "bop": "84",
+     "edicto": "2942",
+     "extracto": "APROBACIÓN DEFINITIVA PROGRAMA DE GESTIÓN DE COLONIAS FELINAS EN EL TÉRMINO MUNICIPAL DE IBI.",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/05/06_84/2025_002942.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "jijona-xixona",
+   "nombre": "Jijona/Xixona",
+   "estado": "prorrogado",
+   "texto": "Presupuesto prorrogado",
+   "detalle": "El ayuntamiento anunció la prórroga el 11 sep 2026. Mientras tanto no hay plazo.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 25 jul 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-09-11",
+    "bop": "173",
+    "edicto": "6960",
+    "extracto": "APROBACIÓN DEFINITIVA DE LA MODIFICACIÓN DE CRÉDITOS 6/2026 DEL PRESUPUESTO PRORROGADO 2026, POR CRÉDITOS EXTRAORDINARIOS Y SUPLEMENTO DE CRÉDITOS",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/09/11_173/2026_006960.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "almudaina",
+   "nombre": "Almudaina",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 30 nov 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 18 mar 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-11-30",
+    "bop": "228",
+    "edicto": "9274",
+    "extracto": "APROBACIÓN DEFINITIVA PRESUPUESTO GENERAL Y PLANTILLA DE PERSONAL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009274.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "beniarda",
+   "nombre": "Beniardá",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 4 nov 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 feb 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-11-04",
+    "bop": "210",
+    "edicto": "8529",
+    "extracto": "ACUERDO DEL PLENO DE LA ENTIDAD BENIARDÀ POR EL QUE SE APRUEBA DEFINITIVAMENTE EL PRESUPUESTO GENERAL PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/04_210/2026_008529.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "benimarfull",
+   "nombre": "Benimarfull",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 26 nov 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-26",
+    "bop": "226",
+    "edicto": "9149",
+    "extracto": "APROBACIÓN DEFINITIVA PRESUPUESTO MUNICIPAL 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/26_226/2026_009149.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "poblets-els",
+   "nombre": "Els Poblets",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 30 nov 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 1 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-30",
+    "bop": "228",
+    "edicto": "9245",
+    "extracto": "APROVACIÓ DEFINITIVA PRESSUPOST EXERCICI 2027, ELS SEUS ANNEXES I BASES D'EXECUCIÓ",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009245.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "vall-de-ebo",
+   "nombre": "Vall de Ebo",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 28 oct 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 26 ene 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-10-28",
+    "bop": "205",
+    "edicto": "8235",
+    "extracto": "APROBACION DEFINITIVA PRESUPUESTO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/10/28_205/2026_008235.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  }
+ ]
+}

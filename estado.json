@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T01:47+01:00",
+ "actualizado": "2026-12-13T01:56+01:00",
  "ejercicio": 2027,
  "municipios": [
   {
@@ -319,26 +319,7 @@
     "anio": 2027,
     "anio_deducido": false
    },
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2026-12-02",
-     "bop": "230",
-     "edicto": "9357",
-     "extracto": "EXPOSICIÓN PÚBLICA APROBACIÓN INICIAL MODIFICACIÓN ORDENANZA FISCAL Nº 29 REGULADORA TASA PRESTACIÓN SERVICIO RECOGIDA MUNICIPAL ANIMALES ABANDONADOS",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/02_230/2026_009357.pdf",
-     "anio": 2027,
-     "anio_deducido": true
-    },
-    {
-     "fecha_bop": "2025-07-21",
-     "bop": "136",
-     "edicto": "5342",
-     "extracto": "APROBACIÓN DEFINITIVA MODIFICACIÓN ORDENANZA FISCAL Nº 29: REGULADORA TASA POR PRESTACIÓN DEL SERVICIO DE RECOGIDA MUNICIPAL DE ANIMALES ABANDONADOS",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/07/21_136/2025_005342.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    }
-   ]
+   "proteccion_animal": []
   },
   {
    "id": "lorcha-orxa-l",
@@ -668,26 +649,7 @@
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 16 jun 2026)",
    "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2026-02-16",
-     "bop": "31",
-     "edicto": "874",
-     "extracto": "APROBACIÓN DEFINITIVA DE LA ORDENANZA MUNICIPAL SOBRE TENENCIA, PROTECCIÓN Y BIENESTAR ANIMAL",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/02/16_31/2026_000874.pdf",
-     "anio": 2026,
-     "anio_deducido": true
-    },
-    {
-     "fecha_bop": "2025-08-14",
-     "bop": "154",
-     "edicto": "6011",
-     "extracto": "APROBACIÓN INICIAL DE LA ORDENANZA MUNICIPAL DE TENENCIA, PROTECCIÓN Y BIENESTAR ANIMAL",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/08/14_154/2025_006011.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    }
-   ]
+   "proteccion_animal": []
   },
   {
    "id": "alfafara",
@@ -843,26 +805,7 @@
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 12 ene 2026)",
    "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2026-07-21",
-     "bop": "135",
-     "edicto": "5494",
-     "extracto": "ANUNCIO DE APROBACIÓN DEFINITIVA ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA DE ANIMALES, BIENESTAR Y PROTECCIÓN ANIMAL",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/07/21_135/2026_005494.pdf",
-     "anio": 2026,
-     "anio_deducido": true
-    },
-    {
-     "fecha_bop": "2026-05-29",
-     "bop": "100",
-     "edicto": "4094",
-     "extracto": "ANUNCIO DE APROBACIÓN INICIAL ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA DE ANIMALES, BIENESTAR Y PROTECCIÓN ANIMAL.",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/05/29_100/2026_004094.pdf",
-     "anio": 2026,
-     "anio_deducido": true
-    }
-   ]
+   "proteccion_animal": []
   },
   {
    "id": "benejuzar",
@@ -1018,26 +961,7 @@
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 22 ene 2025)",
    "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2025-08-08",
-     "bop": "150",
-     "edicto": "5865",
-     "extracto": "APROBACIÓN DEFINITIVA DE LA ORDENANZA REGULADORA DE LA TENENCIA RESPONSABLE Y DEL BIENESTAR ANIMAL.",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/08/08_150/2025_005865.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    },
-    {
-     "fecha_bop": "2025-06-02",
-     "bop": "103",
-     "edicto": "3756",
-     "extracto": "APROBACIÓN INICIAL ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA RESPONSABLE Y DEL BIENESTAR ANIMAL",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/06/02_103/2025_003756.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    }
-   ]
+   "proteccion_animal": []
   },
   {
    "id": "benimassot",
@@ -1109,26 +1033,7 @@
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto publicado: 2026",
    "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2025-05-22",
-     "bop": "96",
-     "edicto": "3298",
-     "extracto": "APROBACIÓN DEFINITIVA ORDENANZA REGULADORA DE CONVIVENCIA CIUDADANA, TENENCIA DE ANIMALES Y OTRAS DISPOSICIONES",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/05/22_96/2025_003298.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    },
-    {
-     "fecha_bop": "2025-02-05",
-     "bop": "24",
-     "edicto": "652",
-     "extracto": "APROBACIÓN INICIAL ORDENANZA REGULADORA DE CONVIVENCIA CIUDADANA, TENENCIA DE ANIMALES Y OTRAS DISPOSICIONES.",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/02/05_24/2025_000652.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    }
-   ]
+   "proteccion_animal": []
   },
   {
    "id": "bolulla",
@@ -1178,20 +1083,20 @@
    "anuncio": null,
    "proteccion_animal": [
     {
-     "fecha_bop": "2026-02-06",
-     "bop": "25",
-     "edicto": "686",
-     "extracto": "RECTIF. DE ERRORES EN LA ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA Y CONVIVENCIA CIUDADANA EN EL ESPACIO PÚBLICO DE ANIMALES DE COMPAÑÍA",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/02/06_25/2026_000686.pdf",
-     "anio": 2026,
+     "fecha_bop": "2025-07-14",
+     "bop": "131",
+     "edicto": "5055",
+     "extracto": "PROGRAMA DE GESTIÓN ÉTICA DE COLONIAS FELINAS DEL MUNICIPIO DE CALP",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/07/14_131/2025_005055.pdf",
+     "anio": 2025,
      "anio_deducido": true
     },
     {
-     "fecha_bop": "2025-07-15",
-     "bop": "132",
-     "edicto": "5099",
-     "extracto": "APROBACIÓN DEFINITIVA ORDENANZA MUNICIPAL REGULADORA DE LA TENENCIA Y CONVIVENCIA CIUDADANA EN ESPACIOS PÚBLICOS DE ANIMALES DE COMPAÑÍA Y POTENCIALMENTE PELIGROSOS",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/07/15_132/2025_005099.pdf",
+     "fecha_bop": "2025-05-28",
+     "bop": "100",
+     "edicto": "3626",
+     "extracto": "INFORMACIÓN PÚBLICA DE LA APROBACIÓN INICIAL DEL PROGRAMA DE GESTIÓN ÉTICA DE COLONIAS FELINAS DEL MUNICIPIO",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/05/28_100/2025_003626.pdf",
      "anio": 2025,
      "anio_deducido": true
     }
@@ -1267,26 +1172,7 @@
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 feb 2026)",
    "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2025-11-26",
-     "bop": "226",
-     "edicto": "8556",
-     "extracto": "APROBACIÓN DEFINITIVA ORDENANZA REGULADORA DEL BIENESTAR ANIMAL",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/11/26_226/2025_008556.pdf",
-     "anio": 2026,
-     "anio_deducido": true
-    },
-    {
-     "fecha_bop": "2025-09-30",
-     "bop": "186",
-     "edicto": "6984",
-     "extracto": "APROBACIÓN INICIAL ORDENANZA REGULADORA DEL BIENESTAR ANIMAL",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/09/30_186/2025_006984.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    }
-   ]
+   "proteccion_animal": []
   },
   {
    "id": "cox",
@@ -1548,26 +1434,7 @@
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 19 ene 2026)",
    "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2026-07-31",
-     "bop": "143",
-     "edicto": "5788",
-     "extracto": "DEROGACIÓN DEFINITIVA ORDENANZA MUNICIPAL PARA LA TENENCIA DE ANIMALES POTENCIALMENTE PELIGROSOS",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/07/31_143/2026_005788.pdf",
-     "anio": 2026,
-     "anio_deducido": true
-    },
-    {
-     "fecha_bop": "2026-04-30",
-     "bop": "80",
-     "edicto": "3022",
-     "extracto": "EXPOSICIÓN PÚBLICA APROBACIÓN INICIAL DEROGACIÓN ORDENANZA MUNICIPAL PARA LA TENENCIA DE ANIMALES POTENCIALMENTE PELIGROSOS",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/04/30_80/2026_003022.pdf",
-     "anio": 2026,
-     "anio_deducido": true
-    }
-   ]
+   "proteccion_animal": []
   },
   {
    "id": "la_nucia",
@@ -1757,17 +1624,7 @@
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 8 ene 2026)",
    "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2025-12-10",
-     "bop": "235",
-     "edicto": "8951",
-     "extracto": "APROBACIÓN PROVISIONAL IMPOSICIÓN DE LA ORDENANZA REGULADORA POR TENENCIA RESPONSABLE Y BIENESTAR ANIMAL",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/12/10_235/2025_008951.pdf",
-     "anio": 2026,
-     "anio_deducido": true
-    }
-   ]
+   "proteccion_animal": []
   },
   {
    "id": "rafal",
@@ -1875,17 +1732,7 @@
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 24 abr 2025)",
    "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2024-10-01",
-     "bop": "189",
-     "edicto": "7617",
-     "extracto": "APROBACIÓN DEFINITIVA ORDENANZA MUNICIPAL DE ANIMALES DE COMPAÑÍA DEL AYUNTAMIENTO DE SAN FULGENCIO",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2024/10/01_189/2024_007617.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    }
-   ]
+   "proteccion_animal": []
   },
   {
    "id": "san-isidro",

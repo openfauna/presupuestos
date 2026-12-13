@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-guardamar-del-segura@presupuestos.openfauna.org
-DTSTAMP:20261213T004740Z
+DTSTAMP:20261213T005654Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Último día para reclamar el presupuesto de Guardamar del Segura

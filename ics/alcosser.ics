@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenFauna//Presupuestos//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:presupuesto-2027-alcosser@presupuestos.openfauna.org
+DTSTAMP:20261213T004740Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Último día para reclamar el presupuesto de Alcosser
+DESCRIPTION:Plazo de reclamaciones al presupuesto municipal 2027 de Alcosser (BOP de Alicante).
+END:VEVENT
+END:VCALENDAR

@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-formentera-del-segura@presupuestos.openfauna.org
-DTSTAMP:20261213T140040Z
+DTSTAMP:20261214T090040Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Último día para reclamar el presupuesto de Formentera del Segura

@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-lorcha-l-orxa@presupuestos.openfauna.org
-DTSTAMP:20261213T140040Z
+DTSTAMP:20261214T090040Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Último día para reclamar el presupuesto de Lorcha/L'Orxa

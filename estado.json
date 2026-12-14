@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T15:00+01:00",
+ "actualizado": "2026-12-14T10:00+01:00",
  "ejercicio": 2027,
  "municipios": [
   {
@@ -475,46 +475,6 @@
     "edicto": "8837",
     "extracto": "EDICTO DE LA APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL PARA EL 2027 Y DE LA PLANTILLA DE PERSONAL.",
     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/13_217/2026_008837.pdf",
-    "anio": 2027,
-    "anio_deducido": false
-   },
-   "proteccion_animal": []
-  },
-  {
-   "id": "millena",
-   "nombre": "Millena",
-   "estado": "cerrado",
-   "texto": "Plazo cerrado",
-   "detalle": "Aprobación inicial en el BOP el 13 oct 2026; el plazo terminó el 3 nov 2026. Pendiente de aprobación definitiva.",
-   "plazo_hasta": "2026-11-03",
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 21 nov 2025)",
-   "anuncio": {
-    "fecha_bop": "2026-10-13",
-    "bop": "194",
-    "edicto": "7815",
-    "extracto": "ANUNCI D'APROVACIÓ INICIAL PRESSUPOST 2027",
-    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/10/13_194/2026_007815.pdf",
-    "anio": 2027,
-    "anio_deducido": false
-   },
-   "proteccion_animal": []
-  },
-  {
-   "id": "san-miguel-de-salinas",
-   "nombre": "San Miguel de Salinas",
-   "estado": "cerrado",
-   "texto": "Plazo cerrado",
-   "detalle": "Aprobación inicial en el BOP el 18 nov 2026; el plazo terminó el 10 dic 2026. Pendiente de aprobación definitiva.",
-   "plazo_hasta": "2026-12-10",
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 dic 2025)",
-   "anuncio": {
-    "fecha_bop": "2026-11-18",
-    "bop": "220",
-    "edicto": "8941",
-    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO DEL AYUNTAMIENTO DE SAN MIGUEL DE SALINAS PARA EL EJERCICIO 2027",
-    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/18_220/2026_008941.pdf",
     "anio": 2027,
     "anio_deducido": false
    },
@@ -2085,6 +2045,26 @@
    "proteccion_animal": []
   },
   {
+   "id": "millena",
+   "nombre": "Millena",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 14 dic 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 21 nov 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-14",
+    "bop": "237",
+    "edicto": "9568",
+    "extracto": "EDICTE APROVACIÓ DEFINITIVA PRESSUPOST GENERAL PER A L'EXERCICI 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/14_237/2026_009568.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
    "id": "poblets-els",
    "nombre": "Els Poblets",
    "estado": "aprobado",
@@ -2099,6 +2079,26 @@
     "edicto": "9245",
     "extracto": "APROVACIÓ DEFINITIVA PRESSUPOST EXERCICI 2027, ELS SEUS ANNEXES I BASES D'EXECUCIÓ",
     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009245.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "san-miguel-de-salinas",
+   "nombre": "San Miguel de Salinas",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 14 dic 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-14",
+    "bop": "237",
+    "edicto": "9590",
+    "extracto": "APROBACIÓN DEFINITIVA PRESUPUESTOS 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/14_237/2026_009590.pdf",
     "anio": 2027,
     "anio_deducido": false
    },

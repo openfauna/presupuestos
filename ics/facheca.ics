@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-facheca@presupuestos.openfauna.org
-DTSTAMP:20261214T090040Z
+DTSTAMP:20261214T140239Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Último día para reclamar el presupuesto de Facheca

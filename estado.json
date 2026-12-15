@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T15:02+01:00",
+ "actualizado": "2026-12-15T10:02+01:00",
  "ejercicio": 2027,
  "municipios": [
   {
@@ -9,7 +9,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 24 nov 2026.",
    "plazo_hasta": "2026-12-16",
-   "dias_habiles_restantes": 3,
+   "dias_habiles_restantes": 2,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 feb 2026)",
    "anuncio": {
     "fecha_bop": "2026-11-24",
@@ -29,7 +29,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 24 nov 2026.",
    "plazo_hasta": "2026-12-16",
-   "dias_habiles_restantes": 3,
+   "dias_habiles_restantes": 2,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 19 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-24",
@@ -59,7 +59,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 24 nov 2026.",
    "plazo_hasta": "2026-12-16",
-   "dias_habiles_restantes": 3,
+   "dias_habiles_restantes": 2,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-24",
@@ -79,7 +79,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 25 nov 2026.",
    "plazo_hasta": "2026-12-17",
-   "dias_habiles_restantes": 4,
+   "dias_habiles_restantes": 3,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-25",
@@ -99,7 +99,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 25 nov 2026.",
    "plazo_hasta": "2026-12-17",
-   "dias_habiles_restantes": 4,
+   "dias_habiles_restantes": 3,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 15 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-25",
@@ -119,7 +119,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 26 nov 2026.",
    "plazo_hasta": "2026-12-18",
-   "dias_habiles_restantes": 5,
+   "dias_habiles_restantes": 4,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 abr 2026)",
    "anuncio": {
     "fecha_bop": "2026-11-26",
@@ -139,7 +139,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 27 nov 2026.",
    "plazo_hasta": "2026-12-21",
-   "dias_habiles_restantes": 6,
+   "dias_habiles_restantes": 5,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 ene 2026)",
    "anuncio": {
     "fecha_bop": "2026-11-27",
@@ -159,7 +159,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 7,
+   "dias_habiles_restantes": 6,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 26 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -198,7 +198,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 7,
+   "dias_habiles_restantes": 6,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -218,7 +218,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 7,
+   "dias_habiles_restantes": 6,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 29 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -238,7 +238,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 7,
+   "dias_habiles_restantes": 6,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 14 ene 2026)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -258,7 +258,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 7,
+   "dias_habiles_restantes": 6,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -288,7 +288,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 1 dic 2026.",
    "plazo_hasta": "2026-12-23",
-   "dias_habiles_restantes": 8,
+   "dias_habiles_restantes": 7,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 29 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-12-01",
@@ -308,7 +308,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 1 dic 2026.",
    "plazo_hasta": "2026-12-23",
-   "dias_habiles_restantes": 8,
+   "dias_habiles_restantes": 7,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 2 mar 2026)",
    "anuncio": {
     "fecha_bop": "2026-12-01",
@@ -328,7 +328,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 2 dic 2026.",
    "plazo_hasta": "2026-12-24",
-   "dias_habiles_restantes": 9,
+   "dias_habiles_restantes": 8,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 12 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-12-02",
@@ -348,7 +348,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 4 dic 2026.",
    "plazo_hasta": "2026-12-29",
-   "dias_habiles_restantes": 11,
+   "dias_habiles_restantes": 10,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-12-04",
@@ -368,7 +368,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 4 dic 2026.",
    "plazo_hasta": "2026-12-29",
-   "dias_habiles_restantes": 11,
+   "dias_habiles_restantes": 10,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 6 jul 2026)",
    "anuncio": {
     "fecha_bop": "2026-12-04",
@@ -388,7 +388,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 7 dic 2026.",
    "plazo_hasta": "2026-12-30",
-   "dias_habiles_restantes": 12,
+   "dias_habiles_restantes": 11,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 5 ene 2026)",
    "anuncio": {
     "fecha_bop": "2026-12-07",
@@ -408,7 +408,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 11 dic 2026.",
    "plazo_hasta": "2027-01-05",
-   "dias_habiles_restantes": 15,
+   "dias_habiles_restantes": 14,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 14 ene 2026)",
    "anuncio": {
     "fecha_bop": "2026-12-11",
@@ -459,46 +459,6 @@
      "anio_deducido": true
     }
    ]
-  },
-  {
-   "id": "agost",
-   "nombre": "Agost",
-   "estado": "cerrado",
-   "texto": "Plazo cerrado",
-   "detalle": "Aprobación inicial en el BOP el 13 nov 2026; el plazo terminó el 4 dic 2026. Pendiente de aprobación definitiva.",
-   "plazo_hasta": "2026-12-04",
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 11 dic 2025)",
-   "anuncio": {
-    "fecha_bop": "2026-11-13",
-    "bop": "217",
-    "edicto": "8837",
-    "extracto": "EDICTO DE LA APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL PARA EL 2027 Y DE LA PLANTILLA DE PERSONAL.",
-    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/13_217/2026_008837.pdf",
-    "anio": 2027,
-    "anio_deducido": false
-   },
-   "proteccion_animal": []
-  },
-  {
-   "id": "tormos",
-   "nombre": "Tormos",
-   "estado": "cerrado",
-   "texto": "Plazo cerrado",
-   "detalle": "Aprobación inicial en el BOP el 10 nov 2026; el plazo terminó el 1 dic 2026. Pendiente de aprobación definitiva.",
-   "plazo_hasta": "2026-12-01",
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 28 oct 2025)",
-   "anuncio": {
-    "fecha_bop": "2026-11-10",
-    "bop": "214",
-    "edicto": "8722",
-    "extracto": "APROBACIÓN INICIAL PRESUPUESTO GENERAL EJERCICIO 2027",
-    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/10_214/2026_008722.pdf",
-    "anio": 2027,
-    "anio_deducido": false
-   },
-   "proteccion_animal": []
   },
   {
    "id": "torrevieja",
@@ -1985,6 +1945,26 @@
    "proteccion_animal": []
   },
   {
+   "id": "agost",
+   "nombre": "Agost",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 15 dic 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 11 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-15",
+    "bop": "238",
+    "edicto": "9630",
+    "extracto": "EDICTO DE LA APROBACIÓN DEFINITIVA DEL PRESUPUESTO Y PLANTILLA DE PERSONAL PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/15_238/2026_009630.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
    "id": "almudaina",
    "nombre": "Almudaina",
    "estado": "aprobado",
@@ -2099,6 +2079,26 @@
     "edicto": "9590",
     "extracto": "APROBACIÓN DEFINITIVA PRESUPUESTOS 2027",
     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/14_237/2026_009590.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "tormos",
+   "nombre": "Tormos",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 15 dic 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 28 oct 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-15",
+    "bop": "238",
+    "edicto": "9608",
+    "extracto": "APROBACIÓN DEFINITIVA PRESUPUESTO GENERAL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/15_238/2026_009608.pdf",
     "anio": 2027,
     "anio_deducido": false
    },

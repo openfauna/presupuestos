@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-villajoyosa-la-vila-joiosa@presupuestos.openfauna.org
-DTSTAMP:20261216T090239Z
+DTSTAMP:20261216T140139Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Último día para reclamar el presupuesto de Villajoyosa/La Vila Joiosa

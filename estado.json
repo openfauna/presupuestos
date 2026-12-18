@@ -1,47 +1,7 @@
 {
- "actualizado": "2026-12-17T15:01+01:00",
+ "actualizado": "2026-12-18T10:00+01:00",
  "ejercicio": 2027,
  "municipios": [
-  {
-   "id": "hondon-de-las-nieves",
-   "nombre": "Hondón de las Nieves",
-   "estado": "abierto",
-   "texto": "Plazo abierto",
-   "detalle": "Aprobación inicial publicada en el BOP el 25 nov 2026.",
-   "plazo_hasta": "2026-12-17",
-   "dias_habiles_restantes": 1,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
-   "anuncio": {
-    "fecha_bop": "2026-11-25",
-    "bop": "225",
-    "edicto": "9110",
-    "extracto": "APROBACIÓN PRESUPUESTO 2027 Y APROBACIÓN PLANTILLA DE PERSONAL INICIAL",
-    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009110.pdf",
-    "anio": 2027,
-    "anio_deducido": false
-   },
-   "proteccion_animal": []
-  },
-  {
-   "id": "tarbena",
-   "nombre": "Tárbena",
-   "estado": "abierto",
-   "texto": "Plazo abierto",
-   "detalle": "Aprobación inicial publicada en el BOP el 25 nov 2026.",
-   "plazo_hasta": "2026-12-17",
-   "dias_habiles_restantes": 1,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 15 dic 2025)",
-   "anuncio": {
-    "fecha_bop": "2026-11-25",
-    "bop": "225",
-    "edicto": "9100",
-    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL Y DE LA PLANTILLA DE PERSONAL PARA EL EJERCICIO 2027",
-    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009100.pdf",
-    "anio": 2027,
-    "anio_deducido": false
-   },
-   "proteccion_animal": []
-  },
   {
    "id": "albatera",
    "nombre": "Albatera",
@@ -49,7 +9,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 26 nov 2026.",
    "plazo_hasta": "2026-12-18",
-   "dias_habiles_restantes": 2,
+   "dias_habiles_restantes": 1,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 abr 2026)",
    "anuncio": {
     "fecha_bop": "2026-11-26",
@@ -69,7 +29,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 27 nov 2026.",
    "plazo_hasta": "2026-12-21",
-   "dias_habiles_restantes": 3,
+   "dias_habiles_restantes": 2,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 27 ene 2026)",
    "anuncio": {
     "fecha_bop": "2026-11-27",
@@ -89,7 +49,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 4,
+   "dias_habiles_restantes": 3,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 26 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -128,7 +88,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 4,
+   "dias_habiles_restantes": 3,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -148,7 +108,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 4,
+   "dias_habiles_restantes": 3,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 29 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -168,7 +128,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 4,
+   "dias_habiles_restantes": 3,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 14 ene 2026)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -188,7 +148,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 30 nov 2026.",
    "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": 4,
+   "dias_habiles_restantes": 3,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-11-30",
@@ -218,7 +178,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 1 dic 2026.",
    "plazo_hasta": "2026-12-23",
-   "dias_habiles_restantes": 5,
+   "dias_habiles_restantes": 4,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 29 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-12-01",
@@ -238,7 +198,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 1 dic 2026.",
    "plazo_hasta": "2026-12-23",
-   "dias_habiles_restantes": 5,
+   "dias_habiles_restantes": 4,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 2 mar 2026)",
    "anuncio": {
     "fecha_bop": "2026-12-01",
@@ -258,7 +218,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 2 dic 2026.",
    "plazo_hasta": "2026-12-24",
-   "dias_habiles_restantes": 6,
+   "dias_habiles_restantes": 5,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 12 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-12-02",
@@ -278,7 +238,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 4 dic 2026.",
    "plazo_hasta": "2026-12-29",
-   "dias_habiles_restantes": 8,
+   "dias_habiles_restantes": 7,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 dic 2025)",
    "anuncio": {
     "fecha_bop": "2026-12-04",
@@ -298,7 +258,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 4 dic 2026.",
    "plazo_hasta": "2026-12-29",
-   "dias_habiles_restantes": 8,
+   "dias_habiles_restantes": 7,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 6 jul 2026)",
    "anuncio": {
     "fecha_bop": "2026-12-04",
@@ -318,7 +278,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 7 dic 2026.",
    "plazo_hasta": "2026-12-30",
-   "dias_habiles_restantes": 9,
+   "dias_habiles_restantes": 8,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 5 ene 2026)",
    "anuncio": {
     "fecha_bop": "2026-12-07",
@@ -338,7 +298,7 @@
    "texto": "Plazo abierto",
    "detalle": "Aprobación inicial publicada en el BOP el 11 dic 2026.",
    "plazo_hasta": "2027-01-05",
-   "dias_habiles_restantes": 12,
+   "dias_habiles_restantes": 11,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 14 ene 2026)",
    "anuncio": {
     "fecha_bop": "2026-12-11",
@@ -346,6 +306,86 @@
     "edicto": "9566",
     "extracto": "APROBACIÓN INICIAL PRESUPUESTO GENERAL 2027",
     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/11_236/2026_009566.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "benasau",
+   "nombre": "Benasau",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 18 dic 2026.",
+   "plazo_hasta": "2027-01-13",
+   "dias_habiles_restantes": 15,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 16 ene 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-18",
+    "bop": "241",
+    "edicto": "9740",
+    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO MUNICIPAL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/18_241/2026_009740.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "benifallim",
+   "nombre": "Benifallim",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 18 dic 2026.",
+   "plazo_hasta": "2027-01-13",
+   "dias_habiles_restantes": 15,
+   "ultimo_presupuesto": "",
+   "anuncio": {
+    "fecha_bop": "2026-12-18",
+    "bop": "241",
+    "edicto": "9763",
+    "extracto": "ANUNCIO APROBACIÓN INICIAL PRESUPUESTO EJERCICIO 2027 Y PLANTILLA DE PERSONAL",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/18_241/2026_009763.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "gaianes",
+   "nombre": "Gaianes",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 18 dic 2026.",
+   "plazo_hasta": "2027-01-13",
+   "dias_habiles_restantes": 15,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 20 ene 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-18",
+    "bop": "241",
+    "edicto": "9752",
+    "extracto": "APROBACIÓN INICIAL PRESUPUESTO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/18_241/2026_009752.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "parcent",
+   "nombre": "Parcent",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 18 dic 2026.",
+   "plazo_hasta": "2027-01-13",
+   "dias_habiles_restantes": 15,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 13 feb 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-18",
+    "bop": "241",
+    "edicto": "9766",
+    "extracto": "APROVACIÓ INICIAL PRESSUPOST GENERAL 2027, BASES EXEC., RPT, ANNEXES, PLA ESTRAT. SUBVS., MARCS PRESSUP. 28-30",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/18_241/2026_009766.pdf",
     "anio": 2027,
     "anio_deducido": false
    },
@@ -366,6 +406,56 @@
     "edicto": "9691",
     "extracto": "APROBACIÓN INICIAL PRESUPUESTO DEL AYUNTAMIENTO DE TEULADA CORRESPONDIENTE AL EJERCICIO 2027",
     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/17_240/2026_009691.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "tollos",
+   "nombre": "Tollos",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 18 dic 2026.",
+   "plazo_hasta": "2027-01-13",
+   "dias_habiles_restantes": 15,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 15 ene 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-18",
+    "bop": "241",
+    "edicto": "9736",
+    "extracto": "APROBACIÓN INICIAL PRESUPUESTO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/18_241/2026_009736.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-11-11",
+     "bop": "215",
+     "edicto": "8599",
+     "extracto": "ORDENANZA MUNICIPAL REGULADORA DEL PLAN DE GESTIÓN ÉTICA DE COLONIAS FELINAS URBANAS EN TM DE TOLLOS",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/11_215/2026_008599.pdf",
+     "anio": 2027,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
+   "id": "vall-de-gallinera-la",
+   "nombre": "La Vall de Gallinera",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 18 dic 2026.",
+   "plazo_hasta": "2027-01-13",
+   "dias_habiles_restantes": 15,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-18",
+    "bop": "241",
+    "edicto": "9760",
+    "extracto": "APROVACIÓ INICIAL DEL EL PRESSUPOST GENERAL, BASES D'EXECUCIÓ I PLANTILLA DE PERSONAL PER A L'EXERCICI ECONÒMIC 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/18_241/2026_009760.pdf",
     "anio": 2027,
     "anio_deducido": false
    },
@@ -411,20 +501,40 @@
    ]
   },
   {
-   "id": "confrides",
-   "nombre": "Confrides",
+   "id": "hondon-de-las-nieves",
+   "nombre": "Hondón de las Nieves",
    "estado": "cerrado",
    "texto": "Plazo cerrado",
-   "detalle": "Aprobación inicial en el BOP el 24 nov 2026; el plazo terminó el 16 dic 2026. Pendiente de aprobación definitiva.",
-   "plazo_hasta": "2026-12-16",
+   "detalle": "Aprobación inicial en el BOP el 25 nov 2026; el plazo terminó el 17 dic 2026. Pendiente de aprobación definitiva.",
+   "plazo_hasta": "2026-12-17",
    "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 feb 2026)",
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
    "anuncio": {
-    "fecha_bop": "2026-11-24",
-    "bop": "224",
-    "edicto": "9070",
-    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL, BASES DE EJECUCIÓN Y PLANTILLA DE PERSONAL DEL AYUNTAMIENTO DE CONFRIDES PARA EL EJERCICIO 2027",
-    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/24_224/2026_009070.pdf",
+    "fecha_bop": "2026-11-25",
+    "bop": "225",
+    "edicto": "9110",
+    "extracto": "APROBACIÓN PRESUPUESTO 2027 Y APROBACIÓN PLANTILLA DE PERSONAL INICIAL",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009110.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "tarbena",
+   "nombre": "Tárbena",
+   "estado": "cerrado",
+   "texto": "Plazo cerrado",
+   "detalle": "Aprobación inicial en el BOP el 25 nov 2026; el plazo terminó el 17 dic 2026. Pendiente de aprobación definitiva.",
+   "plazo_hasta": "2026-12-17",
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 15 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-11-25",
+    "bop": "225",
+    "edicto": "9100",
+    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO GENERAL Y DE LA PLANTILLA DE PERSONAL PARA EL EJERCICIO 2027",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/25_225/2026_009100.pdf",
     "anio": 2027,
     "anio_deducido": false
    },
@@ -694,18 +804,6 @@
    "proteccion_animal": []
   },
   {
-   "id": "benasau",
-   "nombre": "Benasau",
-   "estado": "pendiente",
-   "texto": "Presupuesto 2027 aún no publicado",
-   "detalle": "",
-   "plazo_hasta": null,
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 16 ene 2026)",
-   "anuncio": null,
-   "proteccion_animal": []
-  },
-  {
    "id": "beneixama",
    "nombre": "Beneixama",
    "estado": "pendiente",
@@ -786,18 +884,6 @@
    "plazo_hasta": null,
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 3 jul 2026)",
-   "anuncio": null,
-   "proteccion_animal": []
-  },
-  {
-   "id": "benifallim",
-   "nombre": "Benifallim",
-   "estado": "pendiente",
-   "texto": "Presupuesto 2027 aún no publicado",
-   "detalle": "",
-   "plazo_hasta": null,
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Sin anuncios de presupuesto en el BOP desde septiembre de 2024",
    "anuncio": null,
    "proteccion_animal": []
   },
@@ -1181,18 +1267,6 @@
    "proteccion_animal": []
   },
   {
-   "id": "gaianes",
-   "nombre": "Gaianes",
-   "estado": "pendiente",
-   "texto": "Presupuesto 2027 aún no publicado",
-   "detalle": "",
-   "plazo_hasta": null,
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 20 ene 2026)",
-   "anuncio": null,
-   "proteccion_animal": []
-  },
-  {
    "id": "gata-de-gorgos",
    "nombre": "Gata de Gorgos",
    "estado": "pendiente",
@@ -1425,18 +1499,6 @@
    "plazo_hasta": null,
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 19 jun 2026)",
-   "anuncio": null,
-   "proteccion_animal": []
-  },
-  {
-   "id": "parcent",
-   "nombre": "Parcent",
-   "estado": "pendiente",
-   "texto": "Presupuesto 2027 aún no publicado",
-   "detalle": "",
-   "plazo_hasta": null,
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 13 feb 2026)",
    "anuncio": null,
    "proteccion_animal": []
   },
@@ -1760,28 +1822,6 @@
    ]
   },
   {
-   "id": "tollos",
-   "nombre": "Tollos",
-   "estado": "pendiente",
-   "texto": "Presupuesto 2027 aún no publicado",
-   "detalle": "",
-   "plazo_hasta": null,
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 15 ene 2026)",
-   "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2026-11-11",
-     "bop": "215",
-     "edicto": "8599",
-     "extracto": "ORDENANZA MUNICIPAL REGULADORA DEL PLAN DE GESTIÓN ÉTICA DE COLONIAS FELINAS URBANAS EN TM DE TOLLOS",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/11_215/2026_008599.pdf",
-     "anio": 2027,
-     "anio_deducido": true
-    }
-   ]
-  },
-  {
    "id": "torremanzanas-torre-de-les-macanes-la",
    "nombre": "Torremanzanas/La Torre de les Maçanes",
    "estado": "pendiente",
@@ -1802,18 +1842,6 @@
    "plazo_hasta": null,
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 10 mar 2026)",
-   "anuncio": null,
-   "proteccion_animal": []
-  },
-  {
-   "id": "vall-de-gallinera-la",
-   "nombre": "La Vall de Gallinera",
-   "estado": "pendiente",
-   "texto": "Presupuesto 2027 aún no publicado",
-   "detalle": "",
-   "plazo_hasta": null,
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 24 dic 2025)",
    "anuncio": null,
    "proteccion_animal": []
   },
@@ -1997,6 +2025,26 @@
     "edicto": "9149",
     "extracto": "APROBACIÓN DEFINITIVA PRESUPUESTO MUNICIPAL 2027",
     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/26_226/2026_009149.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "confrides",
+   "nombre": "Confrides",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 18 dic 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 17 feb 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-18",
+    "bop": "241",
+    "edicto": "9747",
+    "extracto": "APROBACIÓN DEFINITIVA DEL PRESUPUESTO GENERAL, BASES DE EJECUCIÓN Y PLANTILLA DE PERSONAL PARA EL EJERCICIO 2027.",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/18_241/2026_009747.pdf",
     "anio": 2027,
     "anio_deducido": false
    },

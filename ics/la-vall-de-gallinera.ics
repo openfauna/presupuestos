@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenFauna//Presupuestos//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:presupuesto-2027-la-vall-de-gallinera@presupuestos.openfauna.org
+DTSTAMP:20261218T090041Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Último día para reclamar el presupuesto de La Vall de Gallinera
+DESCRIPTION:Plazo de reclamaciones al presupuesto municipal 2027 de La Vall de Gallinera (BOP de Alicante).
+END:VEVENT
+END:VCALENDAR

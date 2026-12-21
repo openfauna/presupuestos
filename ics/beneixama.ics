@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenFauna//Presupuestos//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:presupuesto-2027-beneixama@presupuestos.openfauna.org
+DTSTAMP:20261221T090140Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Último día para reclamar el presupuesto de Beneixama
+DESCRIPTION:Plazo de reclamaciones al presupuesto municipal 2027 de Beneixama (BOP de Alicante).
+END:VEVENT
+END:VCALENDAR

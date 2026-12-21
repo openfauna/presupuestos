@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-petrer@presupuestos.openfauna.org
-DTSTAMP:20261221T090140Z
+DTSTAMP:20261221T140139Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Último día para reclamar el presupuesto de Petrer

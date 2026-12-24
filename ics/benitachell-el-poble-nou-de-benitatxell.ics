@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-benitachell-el-poble-nou-de-benitatxell@presupuestos.openfauna.org
-DTSTAMP:20261224T090141Z
+DTSTAMP:20261224T140139Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Último día para reclamar el presupuesto de Benitachell/El Poble Nou de Benitatxell

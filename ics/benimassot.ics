@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-benimassot@presupuestos.openfauna.org
-DTSTAMP:20261224T090141Z
+DTSTAMP:20261224T140139Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Último día para reclamar el presupuesto de Benimassot

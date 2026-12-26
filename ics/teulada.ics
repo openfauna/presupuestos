@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-teulada@presupuestos.openfauna.org
-DTSTAMP:20261225T140239Z
+DTSTAMP:20261226T090239Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Último día para reclamar el presupuesto de Teulada

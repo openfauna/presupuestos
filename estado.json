@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T15:02+01:00",
+ "actualizado": "2026-12-28T10:01+01:00",
  "ejercicio": 2027,
  "municipios": [
   {
@@ -353,6 +353,45 @@
    "proteccion_animal": []
   },
   {
+   "id": "calpe-calp",
+   "nombre": "Calpe/Calp",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 28 dic 2026.",
+   "plazo_hasta": "2027-01-20",
+   "dias_habiles_restantes": 15,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-28",
+    "bop": "246",
+    "edicto": "9967",
+    "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO MUNICIPAL PARA EL AÑO 2027 DEL AYUNTAMIENTO DE CALP.",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/28_246/2026_009967.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2025-07-14",
+     "bop": "131",
+     "edicto": "5055",
+     "extracto": "PROGRAMA DE GESTIÓN ÉTICA DE COLONIAS FELINAS DEL MUNICIPIO DE CALP",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/07/14_131/2025_005055.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    },
+    {
+     "fecha_bop": "2025-05-28",
+     "bop": "100",
+     "edicto": "3626",
+     "extracto": "INFORMACIÓN PÚBLICA DE LA APROBACIÓN INICIAL DEL PROGRAMA DE GESTIÓN ÉTICA DE COLONIAS FELINAS DEL MUNICIPIO",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/05/28_100/2025_003626.pdf",
+     "anio": 2025,
+     "anio_deducido": true
+    }
+   ]
+  },
+  {
    "id": "cox",
    "nombre": "Cox",
    "estado": "abierto",
@@ -367,6 +406,26 @@
     "edicto": "9928",
     "extracto": "APROBACIÓN INICIAL DEL PRESUPUESTO DEL AYUNTAMIENTO DE COX PARA EL EJERCICIO 2027",
     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/24_245/2026_009928.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
+   "id": "ondara",
+   "nombre": "Ondara",
+   "estado": "abierto",
+   "texto": "Plazo abierto",
+   "detalle": "Aprobación inicial publicada en el BOP el 28 dic 2026.",
+   "plazo_hasta": "2027-01-20",
+   "dias_habiles_restantes": 15,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 25 feb 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-28",
+    "bop": "246",
+    "edicto": "9978",
+    "extracto": "INFORMACIÓ PÚBLICA APROVACIÓ PROVISIONAL PRESSUPOST GENERAL 2027, BASES D´EXECUCIÓ I PLANTILLA DE PERSONAL",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/28_246/2026_009978.pdf",
     "anio": 2027,
     "anio_deducido": false
    },
@@ -569,56 +628,6 @@
     "anio_deducido": false
    },
    "proteccion_animal": []
-  },
-  {
-   "id": "sax",
-   "nombre": "Sax",
-   "estado": "cerrado",
-   "texto": "Plazo cerrado",
-   "detalle": "Aprobación inicial en el BOP el 30 nov 2026; el plazo terminó el 22 dic 2026. Pendiente de aprobación definitiva.",
-   "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 14 ene 2026)",
-   "anuncio": {
-    "fecha_bop": "2026-11-30",
-    "bop": "228",
-    "edicto": "9255",
-    "extracto": "APROBACIÓN INICIAL PRESUPUESTO 2027",
-    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009255.pdf",
-    "anio": 2027,
-    "anio_deducido": false
-   },
-   "proteccion_animal": []
-  },
-  {
-   "id": "verger-el",
-   "nombre": "El Verger",
-   "estado": "cerrado",
-   "texto": "Plazo cerrado",
-   "detalle": "Aprobación inicial en el BOP el 30 nov 2026; el plazo terminó el 22 dic 2026. Pendiente de aprobación definitiva.",
-   "plazo_hasta": "2026-12-22",
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
-   "anuncio": {
-    "fecha_bop": "2026-11-30",
-    "bop": "228",
-    "edicto": "9253",
-    "extracto": "APROVACIÓ INICIAL PRESSUPOST GENERAL EXERCICI 2027 AJUNTAMENT DEL VERGER.",
-    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/11/30_228/2026_009253.pdf",
-    "anio": 2027,
-    "anio_deducido": false
-   },
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2026-08-07",
-     "bop": "148",
-     "edicto": "6084",
-     "extracto": "ANUNCI APROVACIO INICIAL REGLAMENT MUNICIPAL DE GESTIO DE COLONIES FELINES",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/08/07_148/2026_006084.pdf",
-     "anio": 2026,
-     "anio_deducido": true
-    }
-   ]
   },
   {
    "id": "agres",
@@ -1027,37 +1036,6 @@
    "proteccion_animal": []
   },
   {
-   "id": "calpe-calp",
-   "nombre": "Calpe/Calp",
-   "estado": "pendiente",
-   "texto": "Presupuesto 2027 aún no publicado",
-   "detalle": "",
-   "plazo_hasta": null,
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 23 dic 2025)",
-   "anuncio": null,
-   "proteccion_animal": [
-    {
-     "fecha_bop": "2025-07-14",
-     "bop": "131",
-     "edicto": "5055",
-     "extracto": "PROGRAMA DE GESTIÓN ÉTICA DE COLONIAS FELINAS DEL MUNICIPIO DE CALP",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/07/14_131/2025_005055.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    },
-    {
-     "fecha_bop": "2025-05-28",
-     "bop": "100",
-     "edicto": "3626",
-     "extracto": "INFORMACIÓN PÚBLICA DE LA APROBACIÓN INICIAL DEL PROGRAMA DE GESTIÓN ÉTICA DE COLONIAS FELINAS DEL MUNICIPIO",
-     "url": "https://www.dip-alicante.es/bop2/pdftotal/2025/05/28_100/2025_003626.pdf",
-     "anio": 2025,
-     "anio_deducido": true
-    }
-   ]
-  },
-  {
    "id": "campello-el",
    "nombre": "El Campello",
    "estado": "pendiente",
@@ -1364,18 +1342,6 @@
    "plazo_hasta": null,
    "dias_habiles_restantes": null,
    "ultimo_presupuesto": "Último presupuesto: 2025 (aprobación definitiva 17 feb 2025)",
-   "anuncio": null,
-   "proteccion_animal": []
-  },
-  {
-   "id": "ondara",
-   "nombre": "Ondara",
-   "estado": "pendiente",
-   "texto": "Presupuesto 2027 aún no publicado",
-   "detalle": "",
-   "plazo_hasta": null,
-   "dias_habiles_restantes": null,
-   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 25 feb 2026)",
    "anuncio": null,
    "proteccion_animal": []
   },
@@ -2144,6 +2110,26 @@
    "proteccion_animal": []
   },
   {
+   "id": "sax",
+   "nombre": "Sax",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 28 dic 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 14 ene 2026)",
+   "anuncio": {
+    "fecha_bop": "2026-12-28",
+    "bop": "246",
+    "edicto": "9974",
+    "extracto": "APROBAR DEFINITIVAMENTE EL PRESUPUESTO MUNICIPAL PARA EL EJERCICIO 2027.",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/28_246/2026_009974.pdf",
+    "anio": 2027,
+    "anio_deducido": false
+   },
+   "proteccion_animal": []
+  },
+  {
    "id": "tarbena",
    "nombre": "Tárbena",
    "estado": "aprobado",
@@ -2241,6 +2227,36 @@
     "anio_deducido": false
    },
    "proteccion_animal": []
+  },
+  {
+   "id": "verger-el",
+   "nombre": "El Verger",
+   "estado": "aprobado",
+   "texto": "Aprobado definitivamente",
+   "detalle": "BOP 28 dic 2026. Ya no se pueden presentar reclamaciones.",
+   "plazo_hasta": null,
+   "dias_habiles_restantes": null,
+   "ultimo_presupuesto": "Último presupuesto: 2026 (aprobación definitiva 30 dic 2025)",
+   "anuncio": {
+    "fecha_bop": "2026-12-28",
+    "bop": "246",
+    "edicto": "9963",
+    "extracto": "ANUNCI APROVACIO DEFINITIVA DEL PRESSUPOST GENERAL DE L'AJUNTAMENT DEL VERGER I EL P.M. D'ESPORTS DEL VERGER",
+    "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/12/28_246/2026_009963.pdf",
+    "anio": 2027,
+    "anio_deducido": true
+   },
+   "proteccion_animal": [
+    {
+     "fecha_bop": "2026-08-07",
+     "bop": "148",
+     "edicto": "6084",
+     "extracto": "ANUNCI APROVACIO INICIAL REGLAMENT MUNICIPAL DE GESTIO DE COLONIES FELINES",
+     "url": "https://www.dip-alicante.es/bop2/pdftotal/2026/08/07_148/2026_006084.pdf",
+     "anio": 2026,
+     "anio_deducido": true
+    }
+   ]
   },
   {
    "id": "villajoyosa-vila-joiosa-la",

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenFauna//Presupuestos//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:presupuesto-2027-ondara@presupuestos.openfauna.org
+DTSTAMP:20261228T090141Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Último día para reclamar el presupuesto de Ondara
+DESCRIPTION:Plazo de reclamaciones al presupuesto municipal 2027 de Ondara (BOP de Alicante).
+END:VEVENT
+END:VCALENDAR

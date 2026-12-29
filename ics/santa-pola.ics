@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenFauna//Presupuestos//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:presupuesto-2027-santa-pola@presupuestos.openfauna.org
+DTSTAMP:20261229T090143Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Último día para reclamar el presupuesto de Santa Pola
+DESCRIPTION:Plazo de reclamaciones al presupuesto municipal 2027 de Santa Pola (BOP de Alicante).
+END:VEVENT
+END:VCALENDAR

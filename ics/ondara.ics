@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-ondara@presupuestos.openfauna.org
-DTSTAMP:20261230T140039Z
+DTSTAMP:20261231T090041Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Último día para reclamar el presupuesto de Ondara

@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-santa-pola@presupuestos.openfauna.org
-DTSTAMP:20270101T140239Z
+DTSTAMP:20270102T090139Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Último día para reclamar el presupuesto de Santa Pola

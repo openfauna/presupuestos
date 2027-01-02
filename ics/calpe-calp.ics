@@ -4,7 +4,7 @@ PRODID:-//OpenFauna//Presupuestos//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:presupuesto-2027-calpe-calp@presupuestos.openfauna.org
-DTSTAMP:20270101T140239Z
+DTSTAMP:20270102T090139Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Último día para reclamar el presupuesto de Calpe/Calp
